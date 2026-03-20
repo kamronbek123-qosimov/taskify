@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes</title>
+    <link rel="icon" href="./img/logo.png" type="image/png" />
+    <link rel="stylesheet" href="./dist/output.css"/>
+    
+  </head>
+  <body>
+    <div class="flex gap-2 mb-5">
+      <a href="./index.html"
+        ><button
+          id="tab-todo"
+          class="flex-1 p-3 rounded-t-xl bg-indigo-500 text-white font-bold"
+        >
+          Taskify
+        </button>
+      </a>
+      <a href="./notes.html"
+        ><button
+          id="tab-notes"
+          class="flex-1 p-3 rounded-t-xl bg-gray-200 text-gray-800 font-bold"
+        >
+          Notes
+        </button>
+      </a>
+    </div>
+    <div class="bg-[#8080808c] p-5 rounded-2xl mt-6 ml-4 mr-4">
+      <h2 class="text-xl font-bold mb-3">
+        Bu yer <span class="text-indigo-500">NOTES BOARD</span>. Sen bu yerga
+        ichingda qolgan gaplarni yoz ⬇️
+      </h2>
+
+      <textarea
+        id="notes"
+        placeholder="Bu yerga o'ylaganlaringni yoz..."
+        class="w-full h-[300px] p-4 rounded-xl resize-none outline-none border-2 placeholder-indigo-400"
+      ></textarea>
+    </div>
+    <script src="./notes.js"></script>
+  </body>
+</html>

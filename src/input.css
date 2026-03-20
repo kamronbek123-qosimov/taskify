@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+#clear-all {
+  cursor: pointer;
+  max-width: 130px;
+  font-size: 13px;
+  outline: none;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgb(247, 76, 76);
+  margin-bottom: 10px;
+  color: white;
+  font-size: 12px;
+  letter-spacing: 1px;
+}

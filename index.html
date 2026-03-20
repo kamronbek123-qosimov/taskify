@@ -1,0 +1,77 @@
+<!doctype html>
+<html class="h-full" lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taskify</title>
+    <link rel="icon" href="./img/logo.png" type="image/png" />
+    <link rel="stylesheet" href="./dist/output.css" />
+  </head>
+  <body>
+    <!-- TABS -->
+    <div
+      class="flex w-full max-w-[600px] gap-2 mb-5 justify-start items-start"
+    >
+      <a href="./index.html">
+        <button
+          id="tab-todo"
+          class="flex-1 p-3 rounded-t-xl bg-indigo-500 text-white font-bold"
+        >
+          Taskify
+        </button>
+      </a>
+      <a href="./notes.html">
+        <button
+          id="tab-notes"
+          class="flex-1 p-3 rounded-t-xl bg-gray-200 text-gray-800 font-bold"
+        >
+          Notes
+        </button>
+      </a>
+    </div>
+    <div class="flex justify-center items-center">
+      <!-- TODO CONTENT -->
+      <div class="w-full max-w-[600px]">
+        <h1
+          class="text-5xl text-center font-bold mb-[50px] text-[#6366F1]"
+        >
+          TASKIFY
+        </h1>
+
+        <!-- FORM -->
+        <form
+          id="form"
+          class="flex flex-col md:flex-row items-center gap-3 mb-14 ml-[30px] mr-[30px]"
+        >
+          <input
+            id="formInput"
+            type="text"
+            required
+            placeholder="Vazifani kiriting"
+            class="input input-accent grow w-full md:flex-1 p-3 rounded-xl border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-300"
+          />
+          <button id="btnf" class="btn btn-soft btn-accent w-full md:w-auto">
+            Qo'shish
+          </button>
+        </form>
+
+        <button id="clear-all" class="mb-3">Hammasini o'chir</button>
+
+        <!-- TODO LIST -->
+        <ul
+          class="overflow-y-auto max-h-[250px] md:max-h-[650px] flex flex-col gap-2.5"
+          id="todo-list"
+        >
+          <template id="template">
+            <li class="bg-base-300 flex items-center gap-2.5 p-5 rounded-2xl">
+              <input type="checkbox" class="checkbox checkbox-success" />
+              <p class="grow"></p>
+              <button class="btn btn-error">O'chirish</button>
+            </li>
+          </template>
+        </ul>
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
